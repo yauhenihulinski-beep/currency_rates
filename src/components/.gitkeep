@@ -1,0 +1,10 @@
+// Components directory
+// This directory will contain reusable React components such as:
+// - CurrencySelector.tsx
+// - CurrencyModal.tsx
+// - SwapButton.tsx
+// - ResultDisplay.tsx
+// etc.
+
+
+
